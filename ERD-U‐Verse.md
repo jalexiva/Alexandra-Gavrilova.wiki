@@ -1,1 +1,0 @@
-https://dbdiagram.io/d/U-Verse-69da2cbd0f7c9ef2c0d0f676
