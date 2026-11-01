@@ -45,4 +45,4 @@ Backend --> Frontend: Заявка сохранена
 deactivate Backend
 Frontend -> Frontend: Открыть модальное окно с информацией, что заявка успешно создана
 Frontend --> Кандидат: Заявка успешно создана
-deactivate Frontend`````
+deactivate Frontend
