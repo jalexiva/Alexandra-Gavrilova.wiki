@@ -1,4 +1,4 @@
-UML Sequence подачи заявки на преподавание
+UML Sequence процесса подачи заявки на преподавание
 
 <img width="1602" height="896" alt="image" src="https://github.com/user-attachments/assets/20cf4230-098c-4663-b0a2-cc6c75c3eb22" />
 
@@ -44,3 +44,5 @@ deactivate Backend
 Frontend -> Frontend: Открыть модальное окно с информацией, что заявка успешно создана
 Frontend --> Кандидат: Заявка успешно создана
 deactivate Frontend`
+
+https://www.plantuml.com/
