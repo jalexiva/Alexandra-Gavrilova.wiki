@@ -2,7 +2,7 @@ UML Sequence процесса подачи заявки на преподава�
 
 <img width="1602" height="896" alt="image" src="https://github.com/user-attachments/assets/20cf4230-098c-4663-b0a2-cc6c75c3eb22" />
 
-`@startuml
+`````@startuml
 actor Кандидат
 participant "Веб-приложение преподавателя" as Frontend
 participant "Backend U-Verse" as Backend
@@ -43,6 +43,6 @@ Backend --> Frontend: Заявка сохранена
 deactivate Backend
 Frontend -> Frontend: Открыть модальное окно с информацией, что заявка успешно создана
 Frontend --> Кандидат: Заявка успешно создана
-deactivate Frontend`
+deactivate Frontend`````
 
 https://www.plantuml.com/
